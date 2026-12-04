@@ -1,11 +1,14 @@
-#include<stdio.h>
-int main() {
-	int a[6], i, sum = 0;
-	for (i = 0; i < 5; i++) {
-		scanf("%d", &a[i]);
-		a[i] *= a[i];
-		sum += a[i];
-	}
-	sum %= 10;
-	printf("%d", sum);
+#include <stdio.h>
+
+int main(void) {
+    int abc, xyz;
+    int sum = 0;
+
+    for (abc = 0; abc < 5; abc++) {
+        scanf("%d", &xyz);
+        sum += xyz * xyz;
+    }
+
+    printf("%d", sum % 10);
+    return 0;
 }
